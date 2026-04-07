@@ -1,0 +1,16 @@
+program exemplo {
+    int x;
+    x = 10;
+    x = 0xFF;
+    x = 3.14;
+    x = 0XFF;   // erro
+    x = .5;     // erro
+    x = 5.;     // erro
+    x = 0x1a3f; // válido
+
+    /* comentario de teste */
+
+    if (x > 0) {
+        print(x);
+    }
+}
